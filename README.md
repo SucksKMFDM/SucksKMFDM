@@ -1,7 +1,5 @@
 <div align="center">
 
-$\color{#E53D53}\text{I'll make}$ $\color{#D43652}\text{something}$ $\color{#C22F52}\text{for names}$ $\color{#B12851}\text{but for now call}$ $\color{#9F2150}\text{me,}$ <br>
-$\color{#E53D53}\text{HABIT,}$ $\color{#D43652}\text{cal (Calvin),}$ $\color{#C22F52}\text{tate,}$ $\color{#B12851}\text{or simon}$ <br>
 
 </div>
 
